@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deforestation Problems | Small Actions Can Change the World</title>
+  <meta name="description" content="A student presentation on deforestation: causes, consequences, an action plan, personal commitments, and an audience quiz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Back to top">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 6 16h5l-6 9h9v5h4v-5h9l-6-9h5z" fill="currentColor"/></svg>
+        <span>Save the Forests</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="Main">
+        <a href="#problem">The Problem</a>
+        <a href="#action-plan">Action Plan</a>
+        <a href="#contribution">My Contribution</a>
+        <a href="#media-kit">Media Kit</a>
+        <a href="#quiz">Quiz</a>
+        <button class="sound-btn sound-btn--small" data-sound-toggle aria-pressed="false">
+          <span class="sound-btn__icon" aria-hidden="true">🔈</span>
+          <span class="sound-btn__label">Sound off</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Student Project · Environmental Studies</p>
+          <h1 class="hero__title">Deforestation <span>Problems</span></h1>
+          <p class="hero__subtitle">Small actions can change the world. The everyday choices we make about paper, food and the products we buy decide what kind of planet we pass on.</p>
+          <p class="hero__intro">Every year, the world loses around <strong>10 million hectares</strong> of forest, an area roughly the size of Iceland. This presentation explains why it happens, what it means for our future, and the simple, realistic steps we can take, starting today.</p>
+          <div class="hero__actions">
+            <a href="#problem" class="btn btn--primary">Explore the Problem</a>
+            <a href="#action-plan" class="btn btn--ghost">See the Action Plan</a>
+            <a href="#quiz" class="btn btn--link">Audience Quiz →</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="forest-scene" aria-hidden="true">
+            <div class="forest-scene__sun"></div>
+            <svg class="forest-scene__layer forest-scene__layer--back" viewBox="0 0 600 300" preserveAspectRatio="none">
+              <path d="M0 300V170l40-60 40 60 30-80 40 80 35-70 45 70 30-90 40 90 35-60 40 60 30-80 40 80 40-70 35 70 40-50 40 50v130z"/>
+            </svg>
+            <svg class="forest-scene__layer forest-scene__layer--mid" viewBox="0 0 600 300" preserveAspectRatio="none">
+              <path d="M0 300V200l30-70 30 70 40-100 40 100 30-60 30 60 40-110 40 110 35-80 35 80 40-90 40 90 30-60 30 60 40-100 40 100v100z"/>
+            </svg>
+            <svg class="forest-scene__layer forest-scene__layer--front" viewBox="0 0 600 300" preserveAspectRatio="none">
+              <path d="M0 300V240l25-60 25 60 20 0 10-20 10 20h20l30-90 30 90h40l-0-10 0 10h30l25-70 25 70 30 0 10-15 10 15h20l35-100 35 100h25l15-30 15 30h30l20-70 20 70h40v60z"/>
+              <rect x="388" y="262" width="10" height="14" rx="2"/>
+              <rect x="410" y="266" width="10" height="10" rx="2"/>
+              <rect x="432" y="263" width="10" height="13" rx="2"/>
+            </svg>
+            <div class="forest-scene__ground"></div>
+            <div class="leaf leaf--1"></div>
+            <div class="leaf leaf--2"></div>
+            <div class="leaf leaf--3"></div>
+          </div>
+          <div class="hero__sound-card">
+            <div>
+              <p class="hero__sound-title">Listen to the forest</p>
+              <p class="hero__sound-text">Turn on ambient sounds of wind and birdsong while you read.</p>
+            </div>
+            <button class="sound-btn" data-sound-toggle aria-pressed="false">
+              <span class="sound-btn__icon" aria-hidden="true">🔈</span>
+              <span class="sound-btn__label">Sound off</span>
+            </button>
+            <label class="volume">
+              <span class="visually-hidden">Volume</span>
+              <input type="range" id="volume" min="0" max="100" value="60" aria-label="Ambient sound volume">
+            </label>
+          </div>
+        </div>
+      </div>
+      <a href="#problem" class="hero__scroll" aria-label="Scroll to the next section"><span></span></a>
+    </section>
+
+    <!-- SECTION 1: PROBLEM -->
+    <section class="section" id="problem">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Section 1</p>
+          <h2>Deep Dive: Impact on the Planet's Future</h2>
+          <p class="section__lead">Forests cover a huge part of our planet and support most land biodiversity, clean the air, and regulate the climate. Yet millions of hectares disappear every year due to agriculture, illegal logging, urban growth, and unsustainable consumption.</p>
+        </header>
+
+        <!-- Stat cards -->
+        <div class="stats">
+          <article class="stat-card reveal">
+            <p class="stat-card__num"><span data-count="10">0</span>M</p>
+            <p class="stat-card__label">hectares of forest lost every year worldwide (2015–2020)</p>
+          </article>
+          <article class="stat-card reveal">
+            <p class="stat-card__num"><span data-count="80">0</span>%</p>
+            <p class="stat-card__label">of land-based species live in forests</p>
+          </article>
+          <article class="stat-card stat-card--alert reveal">
+            <p class="stat-card__num">~<span data-count="10">0</span></p>
+            <p class="stat-card__label">football fields of tropical primary forest disappear every minute</p>
+          </article>
+          <article class="stat-card reveal">
+            <p class="stat-card__num">1.6<span>B</span></p>
+            <p class="stat-card__label">people depend on forests for food, fuel, medicine or income</p>
+          </article>
+        </div>
+        <p class="source-note">Sources: FAO Global Forest Resources Assessment 2020; Global Forest Watch; World Bank. Figures are rounded for presentation.</p>
+
+        <!-- Causes -->
+        <div class="split">
+          <div class="split__col reveal">
+            <h3 class="block-title"><span class="block-title__tag">Causes</span> Why are forests disappearing?</h3>
+            <div class="cards cards--2">
+              <article class="card">
+                <div class="card__icon" aria-hidden="true">🌾</div>
+                <h4>Agriculture</h4>
+                <p>Forests are cleared for farming, cattle ranches and crops, making agriculture one of the main drivers of forest loss.</p>
+              </article>
+              <article class="card">
+                <div class="card__icon" aria-hidden="true">🪓</div>
+                <h4>Illegal logging</h4>
+                <p>Trees are cut down unlawfully and often unsustainably, destroying ecosystems and opening forests to further damage.</p>
+              </article>
+              <article class="card">
+                <div class="card__icon" aria-hidden="true">🏙️</div>
+                <h4>Urban growth</h4>
+                <p>Expanding cities and infrastructure push into natural areas and divide forests into smaller, vulnerable habitats.</p>
+              </article>
+              <article class="card">
+                <div class="card__icon" aria-hidden="true">📦</div>
+                <h4>Unsustainable consumption</h4>
+                <p>High demand for disposable paper, packaging and non-sustainable goods accelerates pressure on the world's forests.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Chart -->
+          <aside class="chart-card reveal" aria-labelledby="chartTitle">
+            <h3 id="chartTitle">What drives forest loss?</h3>
+            <p class="chart-card__sub">Approximate share of global deforestation, 2000–2018</p>
+            <ul class="bar-chart">
+              <li style="--v:50"><span class="bar-chart__label">Cropland expansion</span><span class="bar-chart__bar"><i></i></span><span class="bar-chart__val">~50%</span></li>
+              <li style="--v:38"><span class="bar-chart__label">Livestock grazing</span><span class="bar-chart__bar"><i></i></span><span class="bar-chart__val">~38%</span></li>
+              <li style="--v:7"><span class="bar-chart__label">Urban growth &amp; infrastructure</span><span class="bar-chart__bar"><i></i></span><span class="bar-chart__val">~7%</span></li>
+              <li style="--v:5"><span class="bar-chart__label">Logging, mining &amp; other</span><span class="bar-chart__bar"><i></i></span><span class="bar-chart__val">~5%</span></li>
+            </ul>
+            <p class="chart-card__note">Key takeaway: nearly <strong>9 in 10</strong> hectares of lost forest are turned into farmland. What we eat and buy really matters.</p>
+            <p class="source-note">Source: FAO Remote Sensing Survey, 2021.</p>
+          </aside>
+        </div>
+
+        <!-- Consequences -->
+        <h3 class="block-title reveal"><span class="block-title__tag block-title__tag--alert">Consequences</span> What happens when forests disappear?</h3>
+        <div class="cards cards--4">
+          <article class="card card--consequence reveal">
+            <div class="card__icon" aria-hidden="true">🦧</div>
+            <h4>Habitat loss</h4>
+            <p>Animals lose their homes and shelter, leading to declining biodiversity and poorer ecosystems.</p>
+          </article>
+          <article class="card card--consequence reveal">
+            <div class="card__icon" aria-hidden="true">🌡️</div>
+            <h4>More CO₂ in the atmosphere</h4>
+            <p>Fewer trees mean less carbon absorbed and more carbon dioxide building up in the atmosphere, worsening climate change.</p>
+          </article>
+          <article class="card card--consequence reveal">
+            <div class="card__icon" aria-hidden="true">⛰️</div>
+            <h4>Soil erosion</h4>
+            <p>Without tree roots to hold the ground together, fertile soil erodes more easily and loses its nutrients.</p>
+          </article>
+          <article class="card card--consequence reveal">
+            <div class="card__icon" aria-hidden="true">💧</div>
+            <h4>Droughts &amp; floods</h4>
+            <p>Disrupted natural water regulation makes regions more vulnerable to both severe droughts and damaging floods.</p>
+          </article>
+        </div>
+
+        <!-- Future outlook -->
+        <div class="outlook reveal" id="outlook">
+          <div class="outlook__head">
+            <h3>Future Outlook: Two Paths to 2050</h3>
+            <div class="toggle-group" role="tablist" aria-label="Choose a future scenario">
+              <button role="tab" class="toggle-group__btn is-active" aria-selected="true" data-scenario="now">If we act now</button>
+              <button role="tab" class="toggle-group__btn" aria-selected="false" data-scenario="continue">If nothing changes</button>
+            </div>
+          </div>
+          <div class="outlook__grid">
+            <article class="outlook__card outlook__card--bad" data-panel="continue">
+              <p class="outlook__label">Business as usual</p>
+              <h4>If current trends continue</h4>
+              <ul class="outlook__list">
+                <li>Future generations face <strong>harsher climate change</strong> and much poorer ecosystems.</li>
+                <li>Ongoing habitat loss threatens wildlife and biodiversity.</li>
+                <li>Rising atmospheric CO₂ accelerates warming and weather extremes.</li>
+                <li>Soil erosion and droughts or floods become more frequent.</li>
+                <li>Natural recovery becomes slower and far more costly.</li>
+              </ul>
+            </article>
+            <article class="outlook__card outlook__card--good" data-panel="now">
+              <p class="outlook__label">A greener path</p>
+              <h4>If we take action today</h4>
+              <ul class="outlook__list">
+                <li>A clear plan keeps our environmental impact <strong>as small as possible</strong>.</li>
+                <li>Less disposable paper and packaging reduces waste and tree loss.</li>
+                <li>Sustainable sourcing supports healthier forests and recovery.</li>
+                <li>School and community awareness builds lasting collective habits.</li>
+                <li>Small actions together protect climate stability and biodiversity.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="meter" aria-hidden="true">
+            <span class="meter__label">Forest cover in 2050</span>
+            <div class="meter__track"><div class="meter__fill" id="meterFill"></div></div>
+            <span class="meter__val" id="meterVal">Stable &amp; recovering</span>
+          </div>
+        </div>
+
+        <!-- AVIF Photos (place files in assets/) -->
+        <div class="photo-grid">
+          <figure class="photo photo--1 reveal">
+            <div class="photo__img">
+              <picture>
+                <source srcset="assets/rainforest.avif" type="image/avif">
+                <img src="assets/rainforest.avif" alt="Aerial view of a dense green rainforest canopy" loading="lazy" onerror="this.closest('.photo__img').classList.add('is-fallback'); this.parentElement.style.display='none'; this.closest('.photo__img').querySelector('.photo__fallback').style.display='grid';">
+              </picture>
+              <span class="photo__fallback" style="display:none">Add assets/rainforest.avif</span>
+            </div>
+            <figcaption>A healthy forest: supports land biodiversity, cleans the air and regulates climate.</figcaption>
+          </figure>
+          <figure class="photo photo--2 reveal">
+            <div class="photo__img">
+              <picture>
+                <source srcset="assets/deforestation.avif" type="image/avif">
+                <img src="assets/deforestation.avif" alt="Cleared land with tree stumps next to an intact forest edge" loading="lazy" onerror="this.closest('.photo__img').classList.add('is-fallback'); this.parentElement.style.display='none'; this.closest('.photo__img').querySelector('.photo__fallback').style.display='grid';">
+              </picture>
+              <span class="photo__fallback" style="display:none">Add assets/deforestation.avif</span>
+            </div>
+            <figcaption>Deforestation: leads to habitat loss, soil erosion and more CO₂.</figcaption>
+          </figure>
+          <figure class="photo photo--3 reveal">
+            <div class="photo__img">
+              <picture>
+                <source srcset="assets/water-cycle.avif" type="image/avif">
+                <img src="assets/water-cycle.avif" alt="Forest and rain clouds showing climate and water balance" loading="lazy" onerror="this.closest('.photo__img').classList.add('is-fallback'); this.parentElement.style.display='none'; this.closest('.photo__img').querySelector('.photo__fallback').style.display='grid';">
+              </picture>
+              <span class="photo__fallback" style="display:none">Add assets/water-cycle.avif</span>
+            </div>
+            <figcaption>Climate &amp; water balance: trees help regulate climate and reduce droughts or floods.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 60V30l50-20 50 20 50-25 50 25 50-15 50 15 50-25 50 25 50-20 50 20 50-25 50 25 50-15 50 15 50-25 50 25 50-20 50 20 50-25 50 25 50-15 50 15 50-25 50 25v30z"/></svg>
+    </div>
+
+    <!-- SECTION 2: ACTION PLAN -->
+    <section class="section section--mint" id="action-plan">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Section 2</p>
+          <h2>Action Plan to Minimize the Impact</h2>
+          <p class="section__lead">We need a clear plan to make the impact of deforestation as small as possible. Our action plan focuses on three key steps.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker">1</div>
+            <div class="timeline__card">
+              <p class="timeline__tag">Step 1 · Less waste</p>
+              <h3>Use less disposable paper and packaging</h3>
+              <p>Cut down on single-use paper items and excess packaging in everyday routines at home and at school.</p>
+              <p class="timeline__result"><strong>Impact:</strong> Reduces unnecessary waste and lowers everyday pressure on forest resources.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__marker">2</div>
+            <div class="timeline__card">
+              <p class="timeline__tag">Step 2 · Responsible choices</p>
+              <h3>Choose products from sustainable sources</h3>
+              <p>Look for sustainable origins and eco-friendly labels when buying goods instead of supporting unsustainable consumption.</p>
+              <p class="timeline__result"><strong>Impact:</strong> Encourages responsible production and forest preservation.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__marker">3</div>
+            <div class="timeline__card">
+              <p class="timeline__tag">Step 3 · Collective action</p>
+              <h3>Spread awareness in school and community</h3>
+              <p>Share what matters with classmates, teachers and neighbors so small actions multiply together.</p>
+              <p class="timeline__result"><strong>Impact:</strong> Turns individual habits into a wider community effort.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="impact-strip reveal">
+          <div><strong>Less disposable waste</strong><span>Fewer single-use paper &amp; packaging items</span></div>
+          <div><strong>Sustainable sourcing</strong><span>Choosing goods from responsible origins</span></div>
+          <div><strong>Shared awareness</strong><span>Engaging school and local community</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PERSONAL CONTRIBUTION -->
+    <section class="section" id="contribution">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Section 3</p>
+          <h2>My Personal Contribution</h2>
+          <p class="section__lead">Small actions can change the world—especially when we take them together. Here is how I contribute in daily life.</p>
+        </header>
+
+        <div class="contribution">
+          <div class="contribution__story reveal">
+            <blockquote class="quote">
+              “Small actions can change the world—especially when we take them together.”
+            </blockquote>
+            <div class="commitments">
+              <article class="commit">
+                <span class="commit__icon" aria-hidden="true">📱</span>
+                <div>
+                  <h4>Digital notes instead of extra paper</h4>
+                  <p>I use digital notes instead of extra paper whenever possible.</p>
+                </div>
+              </article>
+              <article class="commit">
+                <span class="commit__icon" aria-hidden="true">♻️</span>
+                <div>
+                  <h4>Recycling cardboard and paper waste</h4>
+                  <p>I recycle cardboard and paper waste properly instead of throwing it into general trash.</p>
+                </div>
+              </article>
+              <article class="commit">
+                <span class="commit__icon" aria-hidden="true">🏷️</span>
+                <div>
+                  <h4>Checking for eco-friendly labels</h4>
+                  <p>I check for eco-friendly labels when buying goods.</p>
+                </div>
+              </article>
+              <article class="commit">
+                <span class="commit__icon" aria-hidden="true">🌱</span>
+                <div>
+                  <h4>Taking part in local green initiatives</h4>
+                  <p>I participate in local green initiatives to support environmental action in my community.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Checklist -->
+          <aside class="checklist reveal" aria-labelledby="checklistTitle">
+            <div class="checklist__head">
+              <div>
+                <h3 id="checklistTitle">My Eco-Action Checklist</h3>
+                <p>Tick the habits you already practise. Your progress is saved on this device.</p>
+              </div>
+              <div class="ring" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <circle class="ring__bg" cx="60" cy="60" r="52"/>
+                  <circle class="ring__fg" id="ringFg" cx="60" cy="60" r="52"/>
+                </svg>
+                <span class="ring__val" id="ringVal">0%</span>
+              </div>
+            </div>
+
+            <ul class="checklist__list" id="checklist">
+              <li><label><input type="checkbox" value="digital-notes"><span class="check"></span><span>I use digital notes instead of extra paper</span></label></li>
+              <li><label><input type="checkbox" value="recycle-cardboard"><span class="check"></span><span>I recycle cardboard and paper waste</span></label></li>
+              <li><label><input type="checkbox" value="eco-labels"><span class="check"></span><span>I check for eco-friendly labels when buying goods</span></label></li>
+              <li><label><input type="checkbox" value="green-initiatives"><span class="check"></span><span>I take part in local green initiatives</span></label></li>
+              <li><label><input type="checkbox" value="less-packaging"><span class="check"></span><span>I use less disposable paper and packaging</span></label></li>
+              <li><label><input type="checkbox" value="sustainable-sources"><span class="check"></span><span>I choose products from sustainable sources</span></label></li>
+              <li><label><input type="checkbox" value="school-awareness"><span class="check"></span><span>I spread awareness in my school and community</span></label></li>
+            </ul>
+
+            <p class="checklist__msg" id="checklistMsg" aria-live="polite">Every journey starts with one step. Pick your first habit!</p>
+            <div class="checklist__foot">
+              <span id="checklistCount">0 of 7 habits</span>
+              <button class="btn btn--small btn--ghost" id="checklistReset">Reset</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: MEDIA KIT -->
+    <section class="section section--dark" id="media-kit">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow eyebrow--light">Section 4</p>
+          <h2>Classroom Presentation &amp; Media Kit</h2>
+          <p class="section__lead">To make this topic memorable, we prepared photos, clear diagrams showing forest loss and recovery, and nature sounds with calm background music so you can feel what is at stake.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter media ideas">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="photo" aria-pressed="false">Photos</button>
+          <button class="filter" data-filter="chart" aria-pressed="false">Diagrams &amp; Charts</button>
+          <button class="filter" data-filter="sound" aria-pressed="false">Nature Sounds</button>
+          <button class="filter" data-filter="music" aria-pressed="false">Calm Music</button>
+        </div>
+
+        <div class="media-grid" id="mediaGrid">
+          <article class="media-card reveal" data-type="photo">
+            <div class="media-card__thumb media-card__thumb--photo"><span>📷</span></div>
+            <div class="media-card__body">
+              <p class="media-card__type">Photo</p>
+              <h4>Forests &amp; deforestation visuals</h4>
+              <p>Real photos showing forest ecosystems and what is lost when trees disappear.</p>
+              <p class="media-card__pair"><strong>Purpose:</strong> Help the audience picture what is at stake</p>
+            </div>
+          </article>
+          <article class="media-card reveal" data-type="chart">
+            <div class="media-card__thumb media-card__thumb--chart"><span>📊</span></div>
+            <div class="media-card__body">
+              <p class="media-card__type">Diagram</p>
+              <h4>Forest loss and recovery</h4>
+              <p>Clear diagrams contrasting forest loss and recovery over time.</p>
+              <p class="media-card__pair"><strong>Purpose:</strong> Show trends and recovery clearly</p>
+            </div>
+          </article>
+          <article class="media-card reveal" data-type="sound">
+            <div class="media-card__thumb media-card__thumb--sound"><span>🐦</span></div>
+            <div class="media-card__body">
+              <p class="media-card__type">Nature sounds</p>
+              <h4>Ambient forest audio</h4>
+              <p>Nature sounds that bring the forest atmosphere into the classroom.</p>
+              <p class="media-card__pair"><strong>Purpose:</strong> Create emotional connection</p>
+              <button class="btn btn--small btn--light" data-sound-toggle aria-pressed="false"><span class="sound-btn__icon" aria-hidden="true">🔈</span> <span class="sound-btn__label">Preview ambience</span></button>
+            </div>
+          </article>
+          <article class="media-card reveal" data-type="music">
+            <div class="media-card__thumb media-card__thumb--music"><span>🎶</span></div>
+            <div class="media-card__body">
+              <p class="media-card__type">Calm music</p>
+              <h4>Calm background music</h4>
+              <p>Soft background music paired with nature sounds to underscore the message.</p>
+              <p class="media-card__pair"><strong>Purpose:</strong> Make the presentation memorable</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: AUDIENCE QUIZ -->
+    <section class="section section--mint" id="quiz">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Audience Quiz</p>
+          <h2>5-Question Audience Quiz</h2>
+          <p class="section__lead">Test what you remember from our presentation on deforestation, action plans, and personal habits.</p>
+        </header>
+
+        <form class="quiz-box reveal" id="audienceQuiz">
+          <fieldset class="quiz-q" data-correct="b">
+            <legend>1. What is the main motto of the project?</legend>
+            <label><input type="radio" name="q1" value="a"><span>"Forests grow back on their own"</span></label>
+            <label><input type="radio" name="q1" value="b"><span>"Small actions can change the world"</span></label>
+            <label><input type="radio" name="q1" value="c"><span>"Technology replaces every tree"</span></label>
+          </fieldset>
+
+          <fieldset class="quiz-q" data-correct="c">
+            <legend>2. Which of the following is listed as a cause of forest loss?</legend>
+            <label><input type="radio" name="q2" value="a"><span>Heavy snowfall</span></label>
+            <label><input type="radio" name="q2" value="b"><span>Using digital notes</span></label>
+            <label><input type="radio" name="q2" value="c"><span>Agriculture, illegal logging, urban growth, and unsustainable consumption</span></label>
+          </fieldset>
+
+          <fieldset class="quiz-q" data-correct="a">
+            <legend>3. What consequences can deforestation lead to?</legend>
+            <label><input type="radio" name="q3" value="a"><span>Habitat loss, more CO₂, soil erosion, and droughts or floods</span></label>
+            <label><input type="radio" name="q3" value="b"><span>More land biodiversity and richer ecosystems</span></label>
+            <label><input type="radio" name="q3" value="c"><span>Lower CO₂ levels and fewer weather extremes</span></label>
+          </fieldset>
+
+          <fieldset class="quiz-q" data-correct="b">
+            <legend>4. How many steps are in the project's action plan to reduce damage?</legend>
+            <label><input type="radio" name="q4" value="a"><span>Two steps</span></label>
+            <label><input type="radio" name="q4" value="b"><span>Three steps (less disposable paper/packaging, sustainable products, spreading awareness)</span></label>
+            <label><input type="radio" name="q4" value="c"><span>Ten steps</span></label>
+          </fieldset>
+
+          <fieldset class="quiz-q" data-correct="c">
+            <legend>5. Which personal habit is mentioned in the presentation?</legend>
+            <label><input type="radio" name="q5" value="a"><span>Printing every note on single-sided paper</span></label>
+            <label><input type="radio" name="q5" value="b"><span>Ignoring labels while shopping</span></label>
+            <label><input type="radio" name="q5" value="c"><span>Using digital notes, recycling cardboard/paper, checking eco-labels, and joining local green initiatives</span></label>
+          </fieldset>
+
+          <div class="quiz-actions">
+            <button type="submit" class="btn btn--primary" id="quizSubmit">Check Answers</button>
+            <button type="button" class="btn btn--ghost" id="quizReset">Reset Quiz</button>
+          </div>
+          <p class="quiz-result" id="quizResult" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h2 class="footer__title">Small actions can change the world.</h2>
+        <p>Small actions really can change the world—especially when we take them together. Thank you for listening, and we're happy to answer your questions!</p>
+      </div>
+      <div>
+        <h3>Project format</h3>
+        <p>Student presentation on deforestation problems, sustainable habits, and collective action.</p>
+        <p class="footer__muted">Presented by: <em>Fedyukovich Arseniy</em> · Class: <em>11 A</em></p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Quick links</h3>
+        <ul class="footer__links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#problem">The Problem</a></li>
+          <li><a href="#action-plan">Action Plan</a></li>
+          <li><a href="#contribution">My Contribution</a></li>
+          <li><a href="#media-kit">Media Kit</a></li>
+          <li><a href="#quiz">Audience Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>Images: AVIF format in <code>assets/</code>. Ambient sound is generated live in your browser.</p>
+      <a href="#hero" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
